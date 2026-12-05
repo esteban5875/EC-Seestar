@@ -6,4 +6,4 @@ Status: no code exists yet. The design is complete enough to implement, and I ma
 
 Scope: the S30 only, on the firmware version named in the document. This is an independent project, not affiliated with or endorsed by ZWO. The telescope library, Seestarpy, is third-party.
 
-Read the design at the GitHub Pages site.
+Read the design at the [Github Pages Site](https://esteban5875.github.io/EC-Seestar/).
